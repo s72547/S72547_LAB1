@@ -1,0 +1,5 @@
+<resources>
+    <color name="dark_background">#FF212121</color>
+    <color name="gray">#FFBBBBBB</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
